@@ -48,7 +48,7 @@
      <!-- <class name="com.amazon.tests.regression.kafka.orders.publishing.advanced.KafkaCompressionTest"/>-->
       <!--FAIL-->
       <!--<class name="com.amazon.tests.regression.kafka.orders.publishing.batchProcessing.OrderBatchPublishingTest"/>-->
-      <!--<class name="com.amazon.tests.regression.kafka.orders.publishing.failures.ConfigurationFailures"/>-->
+      <!--<class name="com.amazon.tests.regression.kafka.failures.configuration.ConfigurationFailures"/>-->
       <!--few FAIL-->
      <!-- <class name="com.amazon.tests.regression.kafka.orders.publishing.failures.OrderEventPublishingFailureTest"/>-->
       <!--yet to run-->
